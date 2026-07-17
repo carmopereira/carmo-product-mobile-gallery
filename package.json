@@ -1,0 +1,28 @@
+{
+	"name": "carmo-product-mobile-gallery",
+	"version": "1.0.3",
+	"description": "Adds a dedicated mobile-only image gallery field to WooCommerce products.",
+	"main": "index.js",
+	"scripts": {
+		"start": "wp-scripts start",
+		"build": "wp-scripts build",
+		"prebuild": "npm version patch --no-git-tag-version && node scripts/sync-version.js",
+		"updateGIT": "node scripts/update-git.js",
+		"symlink": "node scripts/create-symlink.js",
+		"plugin-zip": "wp-scripts plugin-zip"
+	},
+	"keywords": [
+		"wordpress",
+		"woocommerce",
+		"gallery"
+	],
+	"author": "carmopereira",
+	"license": "ISC",
+	"type": "commonjs",
+	"devDependencies": {
+		"@wordpress/scripts": "^33.0.0"
+	},
+	"dependencies": {
+		"@carmopereira/wp-plugin-addons": "^1.1.4"
+	}
+}

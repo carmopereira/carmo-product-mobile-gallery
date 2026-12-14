@@ -3,6 +3,7 @@
  * Plugin Name: Carmo Product Mobile Gallery
  * Description: Adds a dedicated mobile-only image gallery field to WooCommerce products.
  * Author: carmopereira
+ * Author URI: https://carmo.pt
  * Version:           1.0.3
  * Text Domain: carmo-product-mobile-gallery
  */
